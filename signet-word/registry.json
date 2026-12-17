@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "repository": "Lord-Sampad/Lord-sWords",
+  "repository": "Lord-Sampad/Signet-Suite-Plugins",
   "branch": "main",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-17",
   "plugins": [
     {
       "id": "curly-templates",
